@@ -1,0 +1,6 @@
+{
+  "name": "Sunny Kitchen Words",
+  "description": "An interactive 60-second English vocabulary catch-and-sort game for young learners covering bowl, plate, glass, cup, and bottle with spoken pronunciation, cheerful music, and a classroom leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
